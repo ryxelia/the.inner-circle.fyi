@@ -18,6 +18,7 @@ WEB_RING_MEMBERS: tuple[str, ...] = (
     "lumap.xyz",
     "snek.dev",
     "auxim.gay",
+    "mufaro.dev",
 )
 
 
